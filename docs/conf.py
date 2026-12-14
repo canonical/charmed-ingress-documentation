@@ -263,16 +263,8 @@ html_js_files = [
     "js/overwrite_links.js",
 ]
 
-<<<<<<< before updating
-# Allow opt-in build of the OpenAPI "Hello" example so docs stay clean by default.
-html_extra_path = []
-if os.getenv("OPENAPI", ""):
-    tags.add("openapi")  # noqa: F821
-    html_extra_path.append("how-to/assets/openapi.yaml")
-=======
 # Applies the Canonical PDF styling and configuration
 set_modern_pdf_config = True
->>>>>>> after updating
 
 # A string of reStructuredText included at the beginning of every source file.
 # This defines a :center: role that centers table cell content.
