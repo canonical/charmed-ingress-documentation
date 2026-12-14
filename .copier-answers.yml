@@ -1,9 +1,7 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: 2e97e2d
+_commit: 627bc66
 _src_path: gh:canonical/platform-engineering-documentation-files.git
 author: Canonical Ltd.
-discourse: https://discourse.charmhub.io
-display_contributors: false
 docs_host: canonical.com
 github_url: https://github.com/canonical/charmed-ingress-documentation
 html_favicon: ''
@@ -19,9 +17,7 @@ new_domain: canonical.com/juju/docs/charmed-ingresses
 ogp_image: https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg
 old_domain: canonical-ingress-proxy-charms.readthedocs-hosted.com
 product_page: charmhub.io/
-product_tag: ''
 project: Charmed ingress
 repo_default_branch: main
 repo_folder: /docs/
 rtd_slug: juju/docs/charmed-ingresses
-source_edit_link: https://github.com/canonical/charmed-ingress-documentation
