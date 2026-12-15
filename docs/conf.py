@@ -87,14 +87,14 @@ html_context = {
     # Add new categories or entries to update the header automatically.
     "header_nav_dropdowns": {
         "Kubernetes Ingresses": {
-            "Traefik": "https://documentation.ubuntu.com/traefik-k8s-charm/latest/",
-            "Gateway API": "https://charmhub.io/gateway-api-integrator",
-            "Nginx": "https://charmhub.io/nginx-ingress-integrator",
-            "Content Cache K8s": "https://charmhub.io/content-cache-k8s",
+            "Traefik": "https://canonical.com/juju/docs/traefik-k8s-charm/latest/",
+            "Gateway API": "https://canonical.com/juju/docs/gateway-api-integrator-charm/latest/",
+            "Nginx": "https://canonical.com/juju/docs/nginx-ingress-integrator-charm/latest/",
+            "Content Cache K8s": "https://canonical.com/juju/docs/content-cache-k8s-charm/latest/",
         },
         "Machine Ingresses": {
-            "HAProxy": "https://documentation.ubuntu.com/haproxy-charm/latest/",
-            "Content Cache": "https://charmhub.io/content-cache",
+            "HAProxy": "https://canonical.com/juju/docs/haproxy-charm/latest/",
+            "Content Cache": "https://canonical.com/juju/docs/content-cache-charms/latest/",
         },
     },
     "header_nav_links": {
