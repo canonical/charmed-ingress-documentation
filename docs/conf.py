@@ -143,7 +143,7 @@ sitemap_excludes = [
 
 html_static_path = ["_static"]
 # To override theme templates, add them to docs/_templates/ and uncomment the next line.
-# templates_path = ["_templates"]
+templates_path = ["_templates"]
 
 #############
 # Redirects #
